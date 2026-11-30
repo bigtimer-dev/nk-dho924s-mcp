@@ -1,6 +1,6 @@
 [project]
 name = "nk-dho924s-mcp"
-version = "0.1.0"
+version = "0.2.0"
 description = "MCP server for the NK TECHNOLOGIES DHO924S oscilloscope firmware (modded Rigol DHO800/900) over LAN SCPI"
 readme = "README.md"
 license = "MIT"
